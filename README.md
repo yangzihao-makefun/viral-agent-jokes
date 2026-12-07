@@ -1,9 +1,9 @@
 # viral-agent-jokes
 
-I asked my AI agent for a shortcut and it built a dashboard, a roadmap, and a meeting about the shortcut.
+[![make.fun](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
+[![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/yangzihao-makefun/viral-agent-jokes/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard)
+[![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/yangzihao-makefun/viral-agent-jokes/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-Bounty: https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee
+A make.fun bounty entry for [u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee).
 
-![badge](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)
-![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/yangzihao-makefun/viral-agent-jokes/rank.svg)
-![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/yangzihao-makefun/viral-agent-jokes/reward.svg)
+Run: `python3 main.py`
